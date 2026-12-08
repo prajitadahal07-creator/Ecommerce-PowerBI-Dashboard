@@ -1,9 +1,7 @@
 # E-Commerce Power BI Dashboard
 
 ## Project Overview
-This project was developed as part of my Data Analytics
-class to analyze e-commerce business performance using
-Microsoft Power BI.
+This independent data analytics project explores e-commerce business performance using Microsoft Power BI. The five-page interactive dashboard analyzes $13.84 million in revenue, sales trends, inventory performance, and customer behavior to uncover meaningful business insights and support data-driven decision-making.
 
 ## Project Objectives
 - Analyze sales and revenue trends.
