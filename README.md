@@ -40,7 +40,7 @@ This independent data analytics project explores e-commerce business performance
 <img width="1287" height="699" alt="image" src="https://github.com/user-attachments/assets/2dbc3964-5f7f-4691-a727-ba00f0a53953" />
 
 
-## Key Findings
+
 ## Key Findings
 
 - **Revenue Concentration:** Electronics accounted for approximately 53% of the $13.84M total revenue, highlighting the business's dependence on its leading product category.
