@@ -1,16 +1,36 @@
-# E-Commerce Power BI Dashboard
+# E-Commerce Business Analytics Dashboard | Excel & Power BI
 
 ## Project Overview
-This independent data analytics project explores e-commerce business performance using Microsoft Power BI. The five-page interactive dashboard analyzes $13.84 million in revenue, sales trends, inventory performance, and customer behavior to uncover meaningful business insights and support data-driven decision-making.
+This independent, end-to-end data analytics project examines e-commerce business performance using Microsoft Excel and Power BI. Four datasets were cleaned, validated, and transformed to develop a five-page interactive dashboard analyzing $13.84M in revenue, sales trends, inventory performance, and customer behavior.
 
 ## Project Objectives
-- Analyze sales and revenue trends.
+- Analyze sales performance and revenue trends.
 - Evaluate inventory and product performance.
 - Understand customer purchasing behavior.
 - Present business insights through interactive dashboards.
 
 ## Tools Used
 - Microsoft Power BI
+- Microsoft Excel
+- Power Query
+- DAX Measures
+
+## Methodology
+
+**Data Preparation & Cleaning**
+- Cleaned and validated four datasets by removing duplicates and correcting missing, inconsistent, and invalid values.
+- Applied logical functions (IF, AND, OR, COUNTIF) and text functions (TRIM, UPPER, LOWER) to improve data quality.
+- Standardized data formats and validated records against business rules using helper columns, sorting, and filtering.
+  
+ **Data Transformation & Modeling**
+- Imported and transformed four datasets using Power Query.
+- Designed a relational data model with five tables and six active relationships.
+- Created 17 DAX measures to calculate business KPIs and performance metrics.
+
+**Data Analysis & Visualization**
+- Developed a five-page interactive dashboard with KPIs, slicers, and filters.
+- Analyzed sales trends, product demand, inventory performance, and customer segmentation.
+- Translated analytical findings into actionable business insights.
 
 ## Dashboard Pages
 1. Executive Summary
@@ -50,11 +70,6 @@ This independent data analytics project explores e-commerce business performance
 - **Customer Satisfaction:** An average rating of 4.13/5 across approximately 3,000 reviews indicated generally positive customer feedback, while lower ratings presented opportunities for improvement.
 - **Business Growth:** Revenue and order volume increased from 2024 to 2025, indicating positive year-over-year business performance.
 
-## Skills Developed
-- Data Analysis
-- Data Visualization
-- Business Intelligence
-- Dashboard Development
 
 ## Conclusion
- Through this project, I learned how to transform raw data into meaningful business insights using Power BI. I strengthened my skills in data visualization, KPI development, interactive dashboard design, and analytical thinking. I also gained a better understanding of how data analytics supports business decision-making and the importance of presenting complex information in a clear and actionable way.
+This project strengthened my ability to independently manage an end-to-end analytical workflow, from data cleaning in Excel to interactive dashboard development in Power BI. I gained practical experience in transforming raw data into meaningful insights and communicating findings to support business decisions.
